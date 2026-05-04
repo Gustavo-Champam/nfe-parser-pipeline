@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd" versao="2.04">
+  <Nfse versao="2.04">
+    <InfNfse Id="nfse_demo_002">
+      <Numero>2042</Numero>
+      <CodigoVerificacao>XYZW98765</CodigoVerificacao>
+      <DataEmissao>2026-04-02T14:15:00</DataEmissao>
+      <Status>1</Status>
+      <ValoresNfse>
+        <BaseCalculo>5500.00</BaseCalculo>
+        <Aliquota>0.05</Aliquota>
+        <ValorIss>275.00</ValorIss>
+        <ValorLiquidoNfse>5500.00</ValorLiquidoNfse>
+      </ValoresNfse>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <CpfCnpj>
+            <Cnpj>44555666000177</Cnpj>
+          </CpfCnpj>
+          <InscricaoMunicipal>9876543</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>EMPRESA EXEMPLO B LTDA</RazaoSocial>
+        <Endereco>
+          <Endereco>QUADRA 5 LOTE 10</Endereco>
+          <Numero>50</Numero>
+          <Bairro>ASA NORTE</Bairro>
+          <CodigoMunicipio>5300108</CodigoMunicipio>
+          <Uf>DF</Uf>
+          <Cep>70040010</Cep>
+        </Endereco>
+      </PrestadorServico>
+      <DeclaracaoPrestacaoServico>
+        <InfDeclaracaoPrestacaoServico>
+          <Servico>
+            <Valores>
+              <ValorServicos>5500.00</ValorServicos>
+              <IssRetido>2</IssRetido>
+              <ValorIss>275.00</ValorIss>
+              <BaseCalculo>5500.00</BaseCalculo>
+              <Aliquota>0.05</Aliquota>
+            </Valores>
+            <ItemListaServico>17.06</ItemListaServico>
+            <CodigoTributacaoMunicipio>170600</CodigoTributacaoMunicipio>
+            <Discriminacao>SERVICOS DE TI - DEMO FIXTURE NO RETENTIONS</Discriminacao>
+            <CodigoMunicipio>5300108</CodigoMunicipio>
+          </Servico>
+          <Tomador>
+            <IdentificacaoTomador>
+              <CpfCnpj>
+                <Cnpj>12345678000190</Cnpj>
+              </CpfCnpj>
+            </IdentificacaoTomador>
+            <RazaoSocial>ACME CORP</RazaoSocial>
+            <Endereco>
+              <Endereco>AV PRINCIPAL</Endereco>
+              <Numero>1000</Numero>
+              <CodigoMunicipio>3550308</CodigoMunicipio>
+              <Uf>SP</Uf>
+              <Cep>01310000</Cep>
+            </Endereco>
+          </Tomador>
+        </InfDeclaracaoPrestacaoServico>
+      </DeclaracaoPrestacaoServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>

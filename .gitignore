@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# Build output
+dist/
+build/
+out/
+
+# Uploads / runtime data
+backend/uploads/
+backend/.uploads/
+backend/data/
+*.log
+logs/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Node
+.npm/
+.nyc_output/
+coverage/
+
+# Misc
+.cache/
+.tmp/

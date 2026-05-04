@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nfe-parser-pipeline · demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%96%B8%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <span class="glyph">▸</span>
+        <h1>nfe-parser-pipeline</h1>
+        <span class="tagline">— fiscal document inspector / demo</span>
+      </div>
+      <div class="meta">
+        <span><span class="dot">●</span> demo mode</span>
+        <a href="https://github.com/Gustavo-Champam/nfe-parser-pipeline" target="_blank" rel="noopener">view on github →</a>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p><span class="prompt">$</span> Upload an XML invoice (NFe SEFAZ, ABRASF NFSe, or São Paulo) and watch the dispatcher route it through the right specialized parser.</p>
+      <p><span class="prompt">$</span> The result is a stable canonical document with extracted retentions, math validation, and an audit trail.</p>
+    </section>
+
+    <main class="workspace">
+      <section class="panel">
+        <div class="panel-header">
+          <span><span class="label-prefix">▸</span> input</span>
+          <span id="input-status" style="text-transform: none;"></span>
+        </div>
+        <div class="panel-body">
+          <label class="dropzone" id="dropzone">
+            <div class="icon">⌥</div>
+            <div class="primary">drop an XML file here</div>
+            <div class="secondary">or click to browse — max 10 MB</div>
+            <input type="file" id="file-input" accept=".xml,application/xml,text/xml">
+          </label>
+
+          <div class="fixtures">
+            <div class="label">— or try one of the bundled fixtures —</div>
+            <div class="fixture-list" id="fixture-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <span><span class="label-prefix">▸</span> canonical output</span>
+          <span id="output-meta" style="text-transform: none;"></span>
+        </div>
+        <div class="panel-body" id="output">
+          <div class="result-empty">
+            <div class="icon">{ }</div>
+            <div class="text">
+              waiting for input<span class="cursor-blink"></span><br><br>
+              <code>POST /api/demo/parse</code><br>
+              returns the parsed canonical document
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <span style="color: var(--accent);">▸</span> built by
+        <a href="https://github.com/Gustavo-Champam" target="_blank" rel="noopener">Gustavo Champam</a>
+        — backend developer / computer engineering @ Facens
+      </div>
+      <div>
+        <a href="/health" target="_blank">/health</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/Gustavo-Champam/nfe-parser-pipeline" target="_blank" rel="noopener">repo</a>
+        &nbsp;·&nbsp;
+        <a href="https://www.linkedin.com/in/gustavogutierres-champam-359b45209/" target="_blank" rel="noopener">linkedin</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

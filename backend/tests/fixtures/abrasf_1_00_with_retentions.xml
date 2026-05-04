@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompNfse xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <Nfse versao="1.00">
+    <InfNfse Id="nfse_demo_001">
+      <Numero>1001</Numero>
+      <CodigoVerificacao>ABCDE12345</CodigoVerificacao>
+      <DataEmissao>2026-03-15T10:30:00</DataEmissao>
+      <NaturezaOperacao>1</NaturezaOperacao>
+      <RegimeEspecialTributacao>0</RegimeEspecialTributacao>
+      <OptanteSimplesNacional>2</OptanteSimplesNacional>
+      <IncentivadorCultural>2</IncentivadorCultural>
+      <Status>1</Status>
+      <ValoresNfse>
+        <BaseCalculo>10000.00</BaseCalculo>
+        <Aliquota>0.03</Aliquota>
+        <ValorIss>300.00</ValorIss>
+        <ValorLiquidoNfse>9385.00</ValorLiquidoNfse>
+      </ValoresNfse>
+      <PrestadorServico>
+        <IdentificacaoPrestador>
+          <Cnpj>11222333000181</Cnpj>
+          <InscricaoMunicipal>1234567</InscricaoMunicipal>
+        </IdentificacaoPrestador>
+        <RazaoSocial>EMPRESA EXEMPLO A LTDA</RazaoSocial>
+        <Endereco>
+          <Endereco>RUA EXEMPLO</Endereco>
+          <Numero>100</Numero>
+          <Bairro>CENTRO</Bairro>
+          <CodigoMunicipio>3106200</CodigoMunicipio>
+          <Uf>MG</Uf>
+          <Cep>30130000</Cep>
+        </Endereco>
+      </PrestadorServico>
+      <DeclaracaoPrestacaoServico>
+        <InfDeclaracaoPrestacaoServico>
+          <Servico>
+            <Valores>
+              <ValorServicos>10000.00</ValorServicos>
+              <ValorPis>65.00</ValorPis>
+              <ValorCofins>300.00</ValorCofins>
+              <ValorIr>150.00</ValorIr>
+              <ValorCsll>100.00</ValorCsll>
+              <IssRetido>2</IssRetido>
+              <ValorIss>300.00</ValorIss>
+              <BaseCalculo>10000.00</BaseCalculo>
+              <Aliquota>0.03</Aliquota>
+            </Valores>
+            <ItemListaServico>01.05</ItemListaServico>
+            <CodigoTributacaoMunicipio>010500</CodigoTributacaoMunicipio>
+            <Discriminacao>SERVICO DE CONSULTORIA TECNICA - DEMO FIXTURE</Discriminacao>
+            <CodigoMunicipio>3106200</CodigoMunicipio>
+          </Servico>
+          <Tomador>
+            <IdentificacaoTomador>
+              <CpfCnpj>
+                <Cnpj>12345678000190</Cnpj>
+              </CpfCnpj>
+            </IdentificacaoTomador>
+            <RazaoSocial>ACME CORP</RazaoSocial>
+            <Endereco>
+              <Endereco>AV PRINCIPAL</Endereco>
+              <Numero>1000</Numero>
+              <Bairro>JARDIM</Bairro>
+              <CodigoMunicipio>3550308</CodigoMunicipio>
+              <Uf>SP</Uf>
+              <Cep>01310000</Cep>
+            </Endereco>
+          </Tomador>
+        </InfDeclaracaoPrestacaoServico>
+      </DeclaracaoPrestacaoServico>
+    </InfNfse>
+  </Nfse>
+</CompNfse>
